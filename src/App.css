@@ -1,0 +1,20 @@
+body {
+  background-color: #131313;
+}
+
+.rainbow-text {
+  background: linear-gradient(90deg, #ff0000, #ff9900, #33ff00, #00ffff, #cc00ff, #ff0000);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rainbow-shift 3s linear infinite;
+}
+@keyframes rainbow-shift {
+  to { background-position: 200% center; }
+}
+
+.json-viewer {
+  white-space: pre-wrap;       /* หรือ pre-wrap ถ้าอยากให้ wrap บรรทัดยาวได้ */
+  font-family: monospace; /* ต้องมีด้วย ไม่งั้น indent (space) จะดูเบี้ยวเพราะ font ไม่ monospace */
+}
