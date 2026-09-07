@@ -38,7 +38,7 @@ export default function ProjectPage(){
                     </JsonObject>
                 </JsonArray>
             </JsonEntry>
-            <JsonEntry name="more"><JsonAtrribute>https://github.com/hnpetch</JsonAtrribute></JsonEntry>
+            <JsonEntry name="more"><JsonAtrribute>https://github.com/hnmpetch</JsonAtrribute></JsonEntry>
         </JsonObject>
     )
 }
