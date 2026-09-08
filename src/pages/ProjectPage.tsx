@@ -25,7 +25,7 @@ export default function ProjectPage(){
                     </JsonObject>
                     <JsonObject>
                         <JsonEntry name="name"><RainbowText>MimirRAG</RainbowText></JsonEntry>
-                        <JsonEntry name="description"><JsonStr>AI tradding boty using tranformer and Vector database</JsonStr></JsonEntry>
+                        <JsonEntry name="description"><JsonStr>AI trading bot using transformer and Vector database</JsonStr></JsonEntry>
                         <JsonEntry name="link"><span className="text-white">null</span></JsonEntry>
                         <JsonEntry name="tech_stack">
                             <JsonObject>
